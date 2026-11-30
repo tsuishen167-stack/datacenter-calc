@@ -21,6 +21,11 @@ st.info(
     "Like electricity and fiber internet before it, the question is no longer IF everyone gets it, "
     "but HOW MUCH must be built so everyone can use it cheaply."
 )
+st.caption(
+    "*\"As a utility, nobody doubts it. But there is poverty — places where even water costs much to run. "
+    "Free AI usage? I don't think so. Making AI a utility that everyone can use — "
+    "that should be one of this generation's achievements.\"*"
+)
 
 # --- The world today ---
 st.header("The world today (real numbers)")
